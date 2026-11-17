@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293242377854",
+    "project_id": "movieappc20",
+    "storage_bucket": "movieappc20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293242377854:android:8551deafc0f9f593006a2f",
+        "android_client_info": {
+          "package_name": "com.example.movie_c20"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcFuakIZw69ph1MZeyETaUt3Ans_OBW6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
