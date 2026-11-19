@@ -52,8 +52,6 @@ class _ForgetPasswordScreenState extends State<ForgetPasswordScreen> {
           child: Column(
             children: [
               const SizedBox(height: 16),
-
-              // AppBar
               Row(
                 children: [
                   IconButton(
@@ -77,7 +75,7 @@ class _ForgetPasswordScreenState extends State<ForgetPasswordScreen> {
 
               const SizedBox(height: 40),
               
-                Container(
+                SizedBox(
                   height: 430,
                   width:430 ,
 
@@ -111,8 +109,6 @@ class _ForgetPasswordScreenState extends State<ForgetPasswordScreen> {
               ),
 
               const SizedBox(height: 28),
-
-              // Verify Email Button
               SizedBox(
                 width: double.infinity,
                 height: AppCommon.buttonHeight,

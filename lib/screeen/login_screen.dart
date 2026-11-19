@@ -3,7 +3,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:movie_c20/core/providers/app_provider.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
 import 'package:movie_c20/core/theme/app_common.dart';
-import 'package:movie_c20/screeen/home_screen.dart';
 import 'package:movie_c20/screeen/main_shell.dart';
 
 import 'package:provider/provider.dart';

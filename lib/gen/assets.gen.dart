@@ -11,6 +11,125 @@
 
 import 'package:flutter/widgets.dart';
 
+class $AssetsIconsGen {
+  const $AssetsIconsGen();
+
+  /// File path: assets/Icons/Arabic_icon.png
+  AssetGenImage get arabicIcon =>
+      const AssetGenImage('assets/Icons/Arabic_icon.png');
+
+  /// File path: assets/Icons/Arrow_icon.png
+  AssetGenImage get arrowIcon =>
+      const AssetGenImage('assets/Icons/Arrow_icon.png');
+
+  /// File path: assets/Icons/Email_icon.png
+  AssetGenImage get emailIcon =>
+      const AssetGenImage('assets/Icons/Email_icon.png');
+
+  /// File path: assets/Icons/English_icon.png
+  AssetGenImage get englishIcon =>
+      const AssetGenImage('assets/Icons/English_icon.png');
+
+  /// File path: assets/Icons/Folder.png
+  AssetGenImage get folder => const AssetGenImage('assets/Icons/Folder.png');
+
+  /// File path: assets/Icons/Home_icon.png
+  AssetGenImage get homeIcon =>
+      const AssetGenImage('assets/Icons/Home_icon.png');
+
+  /// File path: assets/Icons/Identification_icon.png
+  AssetGenImage get identificationIcon =>
+      const AssetGenImage('assets/Icons/Identification_icon.png');
+
+  /// File path: assets/Icons/Like_icon.png
+  AssetGenImage get likeIcon =>
+      const AssetGenImage('assets/Icons/Like_icon.png');
+
+  /// File path: assets/Icons/Password_icon.png
+  AssetGenImage get passwordIcon =>
+      const AssetGenImage('assets/Icons/Password_icon.png');
+
+  /// File path: assets/Icons/Phone_icon.png
+  AssetGenImage get phoneIcon =>
+      const AssetGenImage('assets/Icons/Phone_icon.png');
+
+  /// File path: assets/Icons/Profiel_icon.png
+  AssetGenImage get profielIcon =>
+      const AssetGenImage('assets/Icons/Profiel_icon.png');
+
+  /// File path: assets/Icons/Search_icon.png
+  AssetGenImage get searchIcon =>
+      const AssetGenImage('assets/Icons/Search_icon.png');
+
+  /// File path: assets/Icons/User-4.png
+  AssetGenImage get user4 => const AssetGenImage('assets/Icons/User-4.png');
+
+  /// File path: assets/Icons/WatchList_icon.png
+  AssetGenImage get watchListIcon =>
+      const AssetGenImage('assets/Icons/WatchList_icon.png');
+
+  /// File path: assets/Icons/back_icon.png
+  AssetGenImage get backIcon =>
+      const AssetGenImage('assets/Icons/back_icon.png');
+
+  /// File path: assets/Icons/explore_icon.png
+  AssetGenImage get exploreIcon =>
+      const AssetGenImage('assets/Icons/explore_icon.png');
+
+  /// File path: assets/Icons/eye_icon.png
+  AssetGenImage get eyeIcon => const AssetGenImage('assets/Icons/eye_icon.png');
+
+  /// File path: assets/Icons/favorite_icon.png
+  AssetGenImage get favoriteIcon =>
+      const AssetGenImage('assets/Icons/favorite_icon.png');
+
+  /// File path: assets/Icons/google_icon.png
+  AssetGenImage get googleIcon =>
+      const AssetGenImage('assets/Icons/google_icon.png');
+
+  /// File path: assets/Icons/play.png
+  AssetGenImage get play => const AssetGenImage('assets/Icons/play.png');
+
+  /// File path: assets/Icons/save_icon.png
+  AssetGenImage get saveIcon =>
+      const AssetGenImage('assets/Icons/save_icon.png');
+
+  /// File path: assets/Icons/star_icon.png
+  AssetGenImage get starIcon =>
+      const AssetGenImage('assets/Icons/star_icon.png');
+
+  /// File path: assets/Icons/time_icon.png
+  AssetGenImage get timeIcon =>
+      const AssetGenImage('assets/Icons/time_icon.png');
+
+  /// List of all assets
+  List<AssetGenImage> get values => [
+    arabicIcon,
+    arrowIcon,
+    emailIcon,
+    englishIcon,
+    folder,
+    homeIcon,
+    identificationIcon,
+    likeIcon,
+    passwordIcon,
+    phoneIcon,
+    profielIcon,
+    searchIcon,
+    user4,
+    watchListIcon,
+    backIcon,
+    exploreIcon,
+    eyeIcon,
+    favoriteIcon,
+    googleIcon,
+    play,
+    saveIcon,
+    starIcon,
+    timeIcon,
+  ];
+}
+
 class $AssetsAvatarsGen {
   const $AssetsAvatarsGen();
 
@@ -92,125 +211,6 @@ class $AssetsCastGen {
   ];
 }
 
-class $AssetsIconsGen {
-  const $AssetsIconsGen();
-
-  /// File path: assets/icons/Arabic_icon.png
-  AssetGenImage get arabicIcon =>
-      const AssetGenImage('assets/icons/Arabic_icon.png');
-
-  /// File path: assets/icons/Arrow_icon.png
-  AssetGenImage get arrowIcon =>
-      const AssetGenImage('assets/icons/Arrow_icon.png');
-
-  /// File path: assets/icons/Email_icon.png
-  AssetGenImage get emailIcon =>
-      const AssetGenImage('assets/icons/Email_icon.png');
-
-  /// File path: assets/icons/English_icon.png
-  AssetGenImage get englishIcon =>
-      const AssetGenImage('assets/icons/English_icon.png');
-
-  /// File path: assets/icons/Folder.png
-  AssetGenImage get folder => const AssetGenImage('assets/icons/Folder.png');
-
-  /// File path: assets/icons/Home_icon.png
-  AssetGenImage get homeIcon =>
-      const AssetGenImage('assets/icons/Home_icon.png');
-
-  /// File path: assets/icons/Identification_icon.png
-  AssetGenImage get identificationIcon =>
-      const AssetGenImage('assets/icons/Identification_icon.png');
-
-  /// File path: assets/icons/Like_icon.png
-  AssetGenImage get likeIcon =>
-      const AssetGenImage('assets/icons/Like_icon.png');
-
-  /// File path: assets/icons/Password_icon.png
-  AssetGenImage get passwordIcon =>
-      const AssetGenImage('assets/icons/Password_icon.png');
-
-  /// File path: assets/icons/Phone_icon.png
-  AssetGenImage get phoneIcon =>
-      const AssetGenImage('assets/icons/Phone_icon.png');
-
-  /// File path: assets/icons/Profiel_icon.png
-  AssetGenImage get profielIcon =>
-      const AssetGenImage('assets/icons/Profiel_icon.png');
-
-  /// File path: assets/icons/Search_icon.png
-  AssetGenImage get searchIcon =>
-      const AssetGenImage('assets/icons/Search_icon.png');
-
-  /// File path: assets/icons/User-4.png
-  AssetGenImage get user4 => const AssetGenImage('assets/icons/User-4.png');
-
-  /// File path: assets/icons/WatchList_icon.png
-  AssetGenImage get watchListIcon =>
-      const AssetGenImage('assets/icons/WatchList_icon.png');
-
-  /// File path: assets/icons/back_icon.png
-  AssetGenImage get backIcon =>
-      const AssetGenImage('assets/icons/back_icon.png');
-
-  /// File path: assets/icons/explore_icon.png
-  AssetGenImage get exploreIcon =>
-      const AssetGenImage('assets/icons/explore_icon.png');
-
-  /// File path: assets/icons/eye_icon.png
-  AssetGenImage get eyeIcon => const AssetGenImage('assets/icons/eye_icon.png');
-
-  /// File path: assets/icons/favorite_icon.png
-  AssetGenImage get favoriteIcon =>
-      const AssetGenImage('assets/icons/favorite_icon.png');
-
-  /// File path: assets/icons/google_icon.png
-  AssetGenImage get googleIcon =>
-      const AssetGenImage('assets/icons/google_icon.png');
-
-  /// File path: assets/icons/play.png
-  AssetGenImage get play => const AssetGenImage('assets/icons/play.png');
-
-  /// File path: assets/icons/save_icon.png
-  AssetGenImage get saveIcon =>
-      const AssetGenImage('assets/icons/save_icon.png');
-
-  /// File path: assets/icons/star_icon.png
-  AssetGenImage get starIcon =>
-      const AssetGenImage('assets/icons/star_icon.png');
-
-  /// File path: assets/icons/time_icon.png
-  AssetGenImage get timeIcon =>
-      const AssetGenImage('assets/icons/time_icon.png');
-
-  /// List of all assets
-  List<AssetGenImage> get values => [
-    arabicIcon,
-    arrowIcon,
-    emailIcon,
-    englishIcon,
-    folder,
-    homeIcon,
-    identificationIcon,
-    likeIcon,
-    passwordIcon,
-    phoneIcon,
-    profielIcon,
-    searchIcon,
-    user4,
-    watchListIcon,
-    backIcon,
-    exploreIcon,
-    eyeIcon,
-    favoriteIcon,
-    googleIcon,
-    play,
-    saveIcon,
-    starIcon,
-    timeIcon,
-  ];
-}
-
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
@@ -246,6 +246,10 @@ class $AssetsImagesGen {
   AssetGenImage get boarding5 =>
       const AssetGenImage('assets/images/boarding5.png');
 
+  /// File path: assets/images/empty_state.png
+  AssetGenImage get emptyState =>
+      const AssetGenImage('assets/images/empty_state.png');
+
   /// File path: assets/images/gamerL.png
   AssetGenImage get gamerL => const AssetGenImage('assets/images/gamerL.png');
 
@@ -276,6 +280,7 @@ class $AssetsImagesGen {
     boarding3,
     boarding4,
     boarding5,
+    emptyState,
     gamerL,
     gamerM,
     gamerR,
@@ -286,9 +291,9 @@ class $AssetsImagesGen {
 }
 
 abstract final class Assets {
+  static const $AssetsIconsGen icons = $AssetsIconsGen();
   static const $AssetsAvatarsGen avatars = $AssetsAvatarsGen();
   static const $AssetsCastGen cast = $AssetsCastGen();
-  static const $AssetsIconsGen icons = $AssetsIconsGen();
   static const $AssetsImagesGen images = $AssetsImagesGen();
 }
 

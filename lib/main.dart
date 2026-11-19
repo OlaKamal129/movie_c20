@@ -52,7 +52,6 @@ class MyApp extends StatelessWidget {
         UpdateProfileScreen.routeName: (_) => const UpdateProfileScreen(),
       },
       onGenerateRoute: (settings) {
-        // عشان MovieDetailsScreen بتاخد movieId
         if (settings.name == '/movie-details') {
           final movieId = settings.arguments as int;
           return MaterialPageRoute(
