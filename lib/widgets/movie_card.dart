@@ -21,12 +21,11 @@ class MovieCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        Navigator.push(
-          context,
-          MaterialPageRoute(
-            builder: (context) => MovieDetailsScreen(movieId: movie.id),
-          ),
-        );
+        Navigator.pushNamed(
+  context,
+  '/movie-details',
+  arguments: movie.id,
+);
       },
       child: SizedBox(
         width: width,

@@ -7,6 +7,8 @@ import '../services/auth_service.dart';
 import 'login_screen.dart';
 
 class UpdateProfileScreen extends StatefulWidget {
+  static const String routeName = '/update-profile';
+
   const UpdateProfileScreen({super.key});
 
   @override

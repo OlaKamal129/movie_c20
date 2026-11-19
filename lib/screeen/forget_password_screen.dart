@@ -81,7 +81,7 @@ class _ForgetPasswordScreenState extends State<ForgetPasswordScreen> {
                   height: 430,
                   width:430 ,
 
-                  child: Image.asset(Assets.images.Forgotpassword.path)),
+                  child: Image.asset(Assets.images.forgotpassword.path)),
             
 
               const SizedBox(height: 40),

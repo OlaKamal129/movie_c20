@@ -1,9 +1,11 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
 import 'package:movie_c20/core/theme/app_common.dart';
 
 import 'package:movie_c20/gen/assets.gen.dart';
 import 'package:movie_c20/onboarding/onboarding_screen.dart';
+import 'package:movie_c20/screeen/main_shell.dart';
 
 
 class SplashScreen extends StatefulWidget {
@@ -44,18 +46,17 @@ class _SplashScreenState extends State<SplashScreen>
     );
 
     _controller.forward();
+Future.delayed(const Duration(seconds: 2), () async {
+  if (!mounted) return;
 
-    // بعد ثانيتين روح لصفحة الـ Onboarding
-    Future.delayed(const Duration(seconds: 2), () {
-      if (mounted) {
-        Navigator.pushReplacementNamed(context, OnboardingScreen.routeName);
-        // TODO: غيّر المسار حسب الـ routing بتاعك
-        // Navigator.pushReplacement(
-        //   context,
-        //   MaterialPageRoute(builder: (_) => const OnboardingScreen()),
-        // );
-      }
-    });
+  final user = FirebaseAuth.instance.currentUser;
+
+  if (user != null) {
+    Navigator.pushReplacementNamed(context, MainShell.routeName);
+  } else {
+    Navigator.pushReplacementNamed(context, OnboardingScreen.routeName);
+  }
+});
   }
 
   @override
@@ -85,8 +86,6 @@ class _SplashScreenState extends State<SplashScreen>
                 ),
 
                 const SizedBox(height: 270),
-
-                // ===== Logo Text =====
                SizedBox(
                 height:76 ,width: 180,
                 

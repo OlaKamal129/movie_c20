@@ -9,6 +9,8 @@ import 'login_screen.dart';
 import 'update_profile_screen.dart';
 
 class ProfileScreen extends StatefulWidget {
+  static const String routeName = '/profile';
+
   const ProfileScreen({super.key});
 
   @override

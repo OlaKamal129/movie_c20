@@ -4,6 +4,7 @@ import 'package:movie_c20/core/providers/app_provider.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
 import 'package:movie_c20/core/theme/app_common.dart';
 import 'package:movie_c20/screeen/home_screen.dart';
+import 'package:movie_c20/screeen/main_shell.dart';
 
 import 'package:provider/provider.dart';
 
@@ -47,7 +48,7 @@ class _LoginScreenState extends State<LoginScreen> {
       );
 
       if (!mounted) return;
-      Navigator.pushReplacementNamed(context, HomeScreen.routeName);
+   Navigator.pushReplacementNamed(context, MainShell.routeName);
       
     } catch (e) {
       if (!mounted) return;
