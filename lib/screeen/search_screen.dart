@@ -72,9 +72,11 @@ class _SearchScreenState extends State<SearchScreen> {
     }
   }
 
-  @override
-  Widget build(BuildContext context) {
-    return SafeArea(
+ @override
+Widget build(BuildContext context) {
+  return Scaffold(                  
+    backgroundColor: AppColors.background, 
+    body: SafeArea(
       child: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
         child: Column(
@@ -85,8 +87,9 @@ class _SearchScreenState extends State<SearchScreen> {
           ],
         ),
       ),
-    );
-  }
+    ),
+  );
+}
 
   Widget buildSearchField() {
     return TextField(

@@ -3,7 +3,9 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:movie_c20/core/providers/app_provider.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
 import 'package:movie_c20/core/theme/app_common.dart';
+import 'package:movie_c20/screeen/main_screen%20.dart';
 import 'package:movie_c20/screeen/main_shell.dart';
+import 'package:movie_c20/services/auth_service.dart';
 
 import 'package:provider/provider.dart';
 
@@ -20,6 +22,10 @@ class _LoginScreenState extends State<LoginScreen> {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
   bool _obscurePassword = true;
+    final AuthService authService = AuthService();
+
+  bool hidePassword = true;
+ 
   bool _isLoading = false;
 
   @override
@@ -66,10 +72,26 @@ class _LoginScreenState extends State<LoginScreen> {
 
   Future<void> signInWithGoogle() async {
     try {
-      // TODO: أكمل كود جوجل ساين إن هنا لاحقاً
+setState(() => _isLoading = true);
+    final error = await authService.loginWithGoogle();
+    if (!mounted) return;
+    setState(() => _isLoading = false);
+
+    if (error != null) {
+      showMessage(error);
+    } else {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (context) => const MainScreen()),
+      );
+    }
+      
     } catch (e) {
       print('Google Login Error: $e');
     }
+  }
+void showMessage(String text) {
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
   }
 
   @override
@@ -85,7 +107,6 @@ class _LoginScreenState extends State<LoginScreen> {
             children: [
               const SizedBox(height: 60),
 
-              // ===== Logo =====
               Image.asset(
                 'assets/images/splash_logo.png',
                 width: 90,
@@ -357,6 +378,8 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 
   Widget _buildLanguageToggle(BuildContext context) {
+
+
     final provider = context.watch<AppProvider>();
     final isEnglish = provider.local == 'en';
 
@@ -398,4 +421,7 @@ class _LoginScreenState extends State<LoginScreen> {
       ),
     );
   }
+
+
+  
 }

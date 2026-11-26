@@ -45,9 +45,9 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   if (snapshot.hasError) {
-    return Center(
+    return const Center(
       child: Text(
-        'Error: ${snapshot.error}',
+       'Something went wrong, check your internet',
         style: const TextStyle(color: Colors.red, fontSize: 16),
         textAlign: TextAlign.center,
       ),
@@ -228,7 +228,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ),
               GestureDetector(
-                onTap: widget.onSeeMorePressed ?? (){Navigator.pushNamed(context, SearchScreen.routeName);},
+                 onTap: widget.onSeeMorePressed ?? (){Navigator.pushNamed(context, SearchScreen.routeName);},
                 child: const Text(
                   'See More >',
                   style: TextStyle(color: AppColors.primary, fontSize: 14),

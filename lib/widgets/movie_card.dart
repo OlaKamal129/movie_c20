@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
 import 'package:movie_c20/models/movie_model.dart';
+import 'package:movie_c20/screeen/movie_details_screen.dart';
 
 
 
@@ -22,11 +23,18 @@ class MovieCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        Navigator.pushNamed(
-  context,
-  '/movie-details',
-  arguments: movie.id,
-);
+
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => MovieDetailsScreen(movieId: movie.id),
+          ),
+        );
+  //       Navigator.pushNamed(
+  // context,
+  // '/movie-details',
+  // arguments: movie.id,
+// );
       },
       child: SizedBox(
         width: width,

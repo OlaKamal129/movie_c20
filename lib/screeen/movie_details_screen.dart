@@ -1,20 +1,38 @@
+
 import 'package:flutter/material.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
 import 'package:movie_c20/services/api_service.dart';
 import '../models/movie_model.dart';
-
 import '../widgets/movie_card.dart';
 import '../services/user_movies_service.dart';
 
-class MovieDetailsScreen extends StatelessWidget {
+class MovieDetailsScreen extends StatefulWidget {
+  static const String routeName = '/movies';
   final int movieId;
 
-  const MovieDetailsScreen({super.key, required this.movieId});
+  const MovieDetailsScreen({
+    super.key,
+    required this.movieId,
+  });
+
+  @override
+  State<MovieDetailsScreen> createState() => _MovieDetailsScreenState();
+}
+
+class _MovieDetailsScreenState extends State<MovieDetailsScreen> {
+
+  late Future<List<dynamic>> movieData;
+
+  @override
+  void initState() {
+    super.initState();
+    movieData = loadData();
+  }
 
   Future<List<dynamic>> loadData() async {
     final api = MoviesApiService();
-    final movie = await api.getMovieDetails(movieId);
-    final similar = await api.getSuggestions(movieId);
+    final movie = await api.getMovieDetails(widget.movieId);
+    final similar = await api.getSuggestions(widget.movieId);
 
     try {
       await UserMoviesService().addToHistory(movie);
@@ -30,13 +48,14 @@ class MovieDetailsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.background,
       body: FutureBuilder<List<dynamic>>(
-        future: loadData(),
+        future: movieData,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
             return const Center(
               child: CircularProgressIndicator(color: AppColors.primary),
             );
           }
+
           if (snapshot.hasError) {
             return buildErrorView(context);
           }
@@ -163,7 +182,10 @@ class MovieDetailsScreen extends StatelessWidget {
                 const SizedBox(height: 8),
                 Text(
                   '${movie.year}',
-                  style: const TextStyle(color: AppColors.textHint, fontSize: 16),
+                  style: const TextStyle(
+                    color: AppColors.textHint,
+                    fontSize: 16,
+                  ),
                 ),
               ],
             ),
@@ -308,7 +330,10 @@ class MovieDetailsScreen extends StatelessWidget {
                         width: double.infinity,
                         height: 170,
                         color: AppColors.card,
-                        child: const Icon(Icons.image, color: AppColors.textHint),
+                        child: const Icon(
+                          Icons.image,
+                          color: AppColors.textHint,
+                        ),
                       );
                     },
                   ),

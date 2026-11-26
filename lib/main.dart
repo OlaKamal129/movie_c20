@@ -4,6 +4,7 @@ import 'package:movie_c20/core/providers/app_provider.dart';
 import 'package:movie_c20/core/theme/app_theme.dart';
 import 'package:movie_c20/firebase_options.dart';
 import 'package:movie_c20/onboarding/onboarding_screen.dart';
+import 'package:movie_c20/screeen/browse_screen.dart';
 import 'package:movie_c20/screeen/forget_password_screen.dart';
 import 'package:movie_c20/screeen/home_screen.dart';
 import 'package:movie_c20/screeen/login_screen.dart';
@@ -38,8 +39,11 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
-      initialRoute: SplashScreen.routeName,
+       initialRoute: SplashScreen.routeName,
+      // home: MovieDetails
+      //Screen(movieId: 550),
       routes: {
+        
         SplashScreen.routeName: (_) => const SplashScreen(),
         OnboardingScreen.routeName: (_) => const OnboardingScreen(),
         LoginScreen.routeName: (_) => const LoginScreen(),
@@ -48,18 +52,20 @@ class MyApp extends StatelessWidget {
         MainShell.routeName: (_) => const MainShell(),
         HomeScreen.routeName: (_) => const HomeScreen(),
         SearchScreen.routeName: (_) => const SearchScreen(),
+        BrowseScreen.routeName: (_) => const BrowseScreen(),
         ProfileScreen.routeName: (_) => const ProfileScreen(),
         UpdateProfileScreen.routeName: (_) => const UpdateProfileScreen(),
       },
-      onGenerateRoute: (settings) {
-        if (settings.name == '/movie-details') {
-          final movieId = settings.arguments as int;
-          return MaterialPageRoute(
-            builder: (_) => MovieDetailsScreen(movieId: movieId),
-          );
-        }
-        return null;
-      },
+     onGenerateRoute: (settings) {
+  if (settings.name == MovieDetailsScreen.routeName) {
+    final movieId = settings.arguments as int;
+
+    return MaterialPageRoute(
+      builder: (_) => MovieDetailsScreen(movieId: movieId),
+    );
+  }
+  return null;
+},
     );
   }
 }
