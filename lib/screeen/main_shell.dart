@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:movie_c20/core/theme/app_colors.dart';
+import 'package:movie_c20/screeen/browse_screen.dart';
 import 'package:movie_c20/screeen/home_screen.dart';
 import 'package:movie_c20/screeen/search_screen.dart';
 import 'package:movie_c20/screeen/profile_screen.dart';
@@ -18,8 +19,10 @@ class _MainShellState extends State<MainShell> {
 
   final List<Widget> screens = [
     const HomeScreen(),
-    const SearchScreen(),
+     const BrowseScreen(),
+      const SearchScreen(),
     const ProfileScreen(),
+
   ];
 
   @override
@@ -34,20 +37,24 @@ class _MainShellState extends State<MainShell> {
             currentIndex = index;
           });
         },
-        items: const [
-          BottomNavigationBarItem(
-            icon: Icon(Icons.home),
-            label: 'Home',
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.search),
-            label: 'Search',
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.person),
-            label: 'Profile',
-          ),
-        ],
+       items: const [
+  BottomNavigationBarItem(
+    icon: Icon(Icons.home),
+    label: 'Home',
+  ),
+  BottomNavigationBarItem(
+    icon: Icon(Icons.explore),
+    label: 'Browse',
+  ),
+  BottomNavigationBarItem(
+    icon: Icon(Icons.search),
+    label: 'Search',
+  ),
+  BottomNavigationBarItem(
+    icon: Icon(Icons.person),
+    label: 'Profile',
+  ),
+],
       ),
     );
   }

@@ -28,20 +28,22 @@ class _MovieDetailsScreenState extends State<MovieDetailsScreen> {
     super.initState();
     movieData = loadData();
   }
+Future<List<dynamic>> loadData() async {
+  final api = MoviesApiService();
 
-  Future<List<dynamic>> loadData() async {
-    final api = MoviesApiService();
-    final movie = await api.getMovieDetails(widget.movieId);
-    final similar = await api.getSuggestions(widget.movieId);
+  final movie = await api.getMovieDetails(widget.movieId);
+  final similar = await api.getSuggestions(widget.movieId);
 
-    try {
-      await UserMoviesService().addToHistory(movie);
-    } catch (e) {
-      print('HISTORY ERROR: $e');
-    }
+  UserMoviesService()
+      .addToHistory(movie)
+      .timeout(const Duration(seconds: 8))
+      .catchError((error) {
+        print('HISTORY ERROR: $error');
+      });
 
-    return [movie, similar];
-  }
+  return [movie, similar];
+}
+ 
 
   @override
   Widget build(BuildContext context) {

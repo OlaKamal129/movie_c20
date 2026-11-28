@@ -49,28 +49,38 @@ class _MainScreenState extends State<MainScreen> {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
-            buildBarItem(0, 'assets/Icons/Home_icon.png'),
-            buildBarItem(1, 'assets/Icons/Search_icon.png'),
-            buildBarItem(2, 'assets/Icons/explore_icon.png'),
-            buildBarItem(3, 'assets/Icons/Profiel_icon.png'),
-          ],
+    buildBarItem(0, Icons.home),
+    buildBarItem(1, Icons.search),
+    buildBarItem(2, Icons.explore), 
+    buildBarItem(3, Icons.person),
+  ],
+          // children: [
+          //   buildBarItem(0, 'assets/Icons/Home_icon.png'),
+          //   buildBarItem(1, 'assets/Icons/Search_icon.png'),
+          //   buildBarItem(2, 'assets/Icons/explore_icon.png'),
+          //   buildBarItem(3, 'assets/Icons/Profiel_icon.png'),
+          // ],
         ),
       ),
     );
   }
 
-  Widget buildBarItem(int index, String iconPath) {
-    final isSelected = index == selectedIndex;
+  Widget buildBarItem(int index, IconData icon) {
+  final isSelected = index == selectedIndex;
 
-    return GestureDetector(
-      onTap: () => changeTab(index),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16),
-        child: Opacity(
-          opacity: isSelected ? 1.0 : 0.6,
-          child: Image.asset(iconPath, width: 22),
+  return GestureDetector(
+    onTap: () => changeTab(index),
+    child: Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Opacity(
+        opacity: isSelected ? 1.0 : 0.6,
+        child: Icon(
+          icon,
+          color: Colors.white,
+          size: 26,
         ),
       ),
-    );
-  }
+    ),
+  );
+}
 }

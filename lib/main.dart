@@ -40,8 +40,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
        initialRoute: SplashScreen.routeName,
-      // home: MovieDetails
-      //Screen(movieId: 550),
+    
       routes: {
         
         SplashScreen.routeName: (_) => const SplashScreen(),
